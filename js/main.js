@@ -11,17 +11,20 @@ const LITHIUM_HOUSE_CONFIG = {
   province: "Khyber Pakhtunkhwa",
   country: "Pakistan",
 
-  // Verified Business Contact Details & Placeholders
-  whatsappNumber: "923000000000",
-  phoneDisplay: "+92 300 0000000",
-  phoneTel: "+923000000000",
+  // Verified Business Contact Details
+  whatsappNumber: "923225312306",
+  phoneDisplay: "+92 322 5312306",
+  phoneTel: "+923225312306",
   emailDisplay: "info@lithiumhousenowshera.pk",
   addressDisplay: "Main GT Road, Near Cantonment Board, Nowshera, Khyber Pakhtunkhwa, Pakistan",
   openingHoursDisplay: "Monday – Saturday: 9:00 AM – 7:00 PM (Friday Break: 12:30 PM – 2:30 PM)",
   googleMapsUrl: "https://maps.app.goo.gl/WUBxp4S3CZqdrkW3A",
 
   socialLinks: {
-    facebook: "https://www.facebook.com/Lithium.House.Nowshera/",
+    facebook: "https://www.facebook.com/people/Lithium-House-Nowshera/61595559705666/",
+    instagram: "https://www.instagram.com/lithium.house.nowshera/",
+    tiktok: "https://www.tiktok.com/@lithiumhousenowshera",
+    linkedin: "https://www.linkedin.com/in/lithium-house-nowshera-04b731443/",
   }
 };
 
